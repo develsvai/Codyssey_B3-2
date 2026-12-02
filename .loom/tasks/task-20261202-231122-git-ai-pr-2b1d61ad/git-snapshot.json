@@ -14,5 +14,20 @@
     ],
     "captured_at": "2026-12-02T23:11:27+00:00"
   },
-  "after": null
+  "after": {
+    "available": true,
+    "branch_name": "develop",
+    "commit_sha": "7d736c33b6914a1c5b027baed75b2dd9b8a50d9a",
+    "dirty": true,
+    "staged_files": [],
+    "modified_files": [
+      ".gitignore",
+      ".loom/job-runs/job-run-20261202-231126-job-20261120-061450-ai-pr-cli-d3e2472a-62207ebd/job-run.json",
+      ".loom/task-definitions/task-def-20261202-231122-git-ai-pr-47860ee4/task-definition.json"
+    ],
+    "untracked_files": [
+      "\"docs/\\355\\217\\211\\352\\260\\200_\\355\\225\\255\\353\\252\\251.md\""
+    ],
+    "captured_at": "2026-12-02T23:34:36+00:00"
+  }
 }

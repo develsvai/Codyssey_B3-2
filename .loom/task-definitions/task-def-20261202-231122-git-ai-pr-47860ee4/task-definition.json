@@ -4,7 +4,7 @@
   "title": "Git 변경 수집부터 AI 커밋·PR 생성과 검증까지 구현",
   "description": "사용자가 나머지 기능 구현을 직접 요청했다. 기존 CLI/Service/Core/Infrastructure 구조에서 미구현 함수를 연결하고 과제 필수 동작과 오류 처리를 완성한다.",
   "created_at": "2026-12-02T23:11:22+00:00",
-  "updated_at": "2026-12-02T23:11:26+00:00",
+  "updated_at": "2026-12-02T23:34:36+00:00",
   "order_index": 2,
   "legacy_task_id": "task-20261202-231122-git-ai-pr-2b1d61ad",
   "depends_on": [
