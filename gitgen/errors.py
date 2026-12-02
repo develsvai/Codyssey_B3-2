@@ -19,7 +19,3 @@ class AIRequestError(GitgenError):
 
 class OutputValidationError(GitgenError):
     """생성 결과가 요구 형식을 만족하지 않음."""
-
-
-class FeatureNotImplementedError(GitgenError):
-    """기본 구조만 준비되어 아직 실행할 수 없는 기능."""

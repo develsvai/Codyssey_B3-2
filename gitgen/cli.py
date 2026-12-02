@@ -5,7 +5,7 @@ import math
 import sys
 from pathlib import Path
 
-from gitgen.errors import FeatureNotImplementedError, GitgenError
+from gitgen.errors import GitgenError
 from gitgen.models import CommitDraft, GenerationOptions, GenerationRequest, PRDraft
 from gitgen.service import GenerationService
 
@@ -19,15 +19,15 @@ def _temperature(value: str) -> float:
 
 def _positive_int(value: str) -> int:
     number = int(value)
-    if number <= 0:
-        raise argparse.ArgumentTypeError("max-tokens는 양의 정수여야 합니다.")
+    if number < 16:
+        raise argparse.ArgumentTypeError("max-tokens는 16 이상의 정수여야 합니다.")
     return number
 
 
 def parse_request(argv: list[str] | None = None) -> GenerationRequest:
     defaults = GenerationOptions()
     parser = argparse.ArgumentParser(
-        description="Git 변경 사항 기반 커밋·PR 초안 생성기 (현재 기본 구조 단계)"
+        description="Git 변경 사항 기반 커밋·PR 초안 생성기"
     )
     commands = parser.add_subparsers(dest="command", required=True)
     for name, description in (
@@ -36,6 +36,7 @@ def parse_request(argv: list[str] | None = None) -> GenerationRequest:
     ):
         command = commands.add_parser(name, help=description, description=description)
         command.add_argument("--model", help="AI 모델 이름 (기본: AI_MODEL 설정)")
+        command.add_argument("--context", default="", help="변경 배경이나 요구사항 (최대 4,000자)")
         command.add_argument(
             "--temperature", type=_temperature, default=defaults.temperature,
             help=f"생성 다양성 설정, 0~2 (기본: {defaults.temperature})",
@@ -47,7 +48,7 @@ def parse_request(argv: list[str] | None = None) -> GenerationRequest:
         command.add_argument(
             "--safe-mode", action=argparse.BooleanOptionalAction,
             default=defaults.safe_mode,
-            help="전송 전 민감정보 처리 옵션 (기본: 켜짐, 처리 기능은 구현 예정)",
+            help="민감정보 마스킹과 10파일/200줄 전송 제한 (기본: 켜짐)",
         )
     args = parser.parse_args(argv)
     return GenerationRequest(
@@ -58,6 +59,7 @@ def parse_request(argv: list[str] | None = None) -> GenerationRequest:
             temperature=args.temperature,
             max_tokens=args.max_tokens,
             safe_mode=args.safe_mode,
+            context=args.context,
         ),
     )
 
@@ -68,8 +70,6 @@ def run(request: GenerationRequest, service: GenerationService) -> int:
             draft = service.generate_commit(request.options)
         else:
             draft = service.generate_pr(request.options)
-    except FeatureNotImplementedError as error:
-        return report_error(error, exit_code=3)
     except GitgenError as error:
         return report_error(error)
 
@@ -77,6 +77,7 @@ def run(request: GenerationRequest, service: GenerationService) -> int:
         print("변경 사항이 없습니다.")
     else:
         render_draft(draft)
+        print("[INFO] AI 초안입니다. 변경 내용과 테스트 방법을 검토한 뒤 사용하세요.", file=sys.stderr)
     return 0
 
 

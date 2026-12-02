@@ -1,0 +1,18 @@
+{
+  "before": {
+    "available": true,
+    "branch_name": "develop",
+    "commit_sha": "8369d84c72068492663f6b0ab6bc71241c83ba2c",
+    "dirty": true,
+    "staged_files": [],
+    "modified_files": [
+      ".loom/events.jsonl",
+      ".loom/jobs/job-20261120-061450-ai-pr-cli-d3e2472a/job.json"
+    ],
+    "untracked_files": [
+      "\"docs/\\355\\217\\211\\352\\260\\200_\\355\\225\\255\\353\\252\\251.md\""
+    ],
+    "captured_at": "2026-12-02T23:11:27+00:00"
+  },
+  "after": null
+}

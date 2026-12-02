@@ -1,0 +1,30 @@
+{
+  "id": "task-def-20261202-231122-git-ai-pr-47860ee4",
+  "job_definition_id": "job-20261120-061450-ai-pr-cli-d3e2472a",
+  "title": "Git 변경 수집부터 AI 커밋·PR 생성과 검증까지 구현",
+  "description": "사용자가 나머지 기능 구현을 직접 요청했다. 기존 CLI/Service/Core/Infrastructure 구조에서 미구현 함수를 연결하고 과제 필수 동작과 오류 처리를 완성한다.",
+  "created_at": "2026-12-02T23:11:22+00:00",
+  "updated_at": "2026-12-02T23:11:26+00:00",
+  "order_index": 2,
+  "legacy_task_id": "task-20261202-231122-git-ai-pr-2b1d61ad",
+  "depends_on": [
+    "task-def-20261120-061500-python-cli-cfb3846e"
+  ],
+  "expected_output": "동작하는 commit/pr CLI, Git 수집·민감정보 처리·프롬프트·AI API·출력 검증 구현, 자동 테스트와 README",
+  "done_condition": "키 누락과 변경 없음 처리, 커밋 제목과 PR 제목·본문 출력, 필수 길이·섹션·불릿 검사, CLI 파라미터 전달, 민감정보 처리, API 오류 처리와 호출 횟수 제한이 검증된다.",
+  "in_scope": "기존 계층의 기능 구현, API 제공자 설정, Git status/diff 수집, 안전 모드, 프롬프트와 결과 검증, 제한된 재생성, 테스트 및 사용 가이드",
+  "out_of_scope": "원격 push와 GitHub PR 자동 생성, 보너스 기능, 기존 사용자 .env.local 및 평가 문서 수정",
+  "validation_hint": "임시 Git 저장소 통합 테스트, 가짜 AI와 로컬 HTTP 응답으로 성공·실패·호출 제한 검증, 실제 키 없는 CLI 스모크, Python 구문과 Loom metadata 검증",
+  "required_docs": [],
+  "memory_refs": [],
+  "document_outputs": [],
+  "document_output_exceptions": [
+    "README.md"
+  ],
+  "default_agent": "codex",
+  "context_policy_id": "",
+  "executor_policy_id": "",
+  "review_policy": "",
+  "source_proposal_id": "",
+  "source_prompt": ""
+}

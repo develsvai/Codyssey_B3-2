@@ -11,6 +11,7 @@ class GenerationOptions:
     temperature: float = 0.2
     max_tokens: int = 800
     safe_mode: bool = True
+    context: str = ""
 
 
 @dataclass(frozen=True)
@@ -21,9 +22,24 @@ class GenerationRequest:
 
 
 @dataclass(frozen=True)
-class ChangeSet:
-    files: tuple[str, ...]
+class FileChange:
+    path: str
     diff: str
+
+
+@dataclass(frozen=True)
+class ChangeSet:
+    changes: tuple[FileChange, ...]
+    source: str = "working"
+    warnings: tuple[str, ...] = ()
+
+    @property
+    def files(self) -> tuple[str, ...]:
+        return tuple(change.path for change in self.changes)
+
+    @property
+    def diff(self) -> str:
+        return "\n".join(change.diff for change in self.changes)
 
 
 @dataclass(frozen=True)

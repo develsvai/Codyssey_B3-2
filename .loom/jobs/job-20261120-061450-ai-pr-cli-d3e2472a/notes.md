@@ -6,3 +6,9 @@
 
 - Task: `task-20261120-061500-python-cli-a104f7f5`
 - Tags: `architecture`, `validation`
+## 2026-12-02T23:32:46+00:00
+
+사용자 제공 Codyssey_api.pdf를 확인해 기존 API_KEY가 Codyssey 가상 키임을 확인했다. 공식 OpenAI Responses 주소로 보낸 초기 401을 접속 주소·프로토콜 오류로 정정했다. Codyssey /v1/chat/completions와 model/messages/temperature/max_tokens 형식으로 변경한 뒤 같은 키로 커밋·PR 실호출 및 출력 규칙 검증이 모두 성공했다. 실제 저장소 대신 합성 diff만 사용했다.
+
+- Task: `task-20261202-231122-git-ai-pr-2b1d61ad`
+- Tags: `api`, `validation`
