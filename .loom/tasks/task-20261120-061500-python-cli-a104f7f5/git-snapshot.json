@@ -1,0 +1,16 @@
+{
+  "before": {
+    "available": true,
+    "branch_name": "develop",
+    "commit_sha": "93ea6daf16389e10420c2ecb7d291177b47042fd",
+    "dirty": true,
+    "staged_files": [],
+    "modified_files": [],
+    "untracked_files": [
+      ".env.local",
+      "\"docs/\\355\\217\\211\\352\\260\\200_\\355\\225\\255\\353\\252\\251.md\""
+    ],
+    "captured_at": "2026-12-02T19:45:04+00:00"
+  },
+  "after": null
+}

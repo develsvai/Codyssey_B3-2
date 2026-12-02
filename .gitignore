@@ -1,1 +1,12 @@
 .loom
+
+# 로컬 설정과 비밀값
+.env
+.env.*
+!.env.example
+
+# Python 실행 환경과 캐시
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/

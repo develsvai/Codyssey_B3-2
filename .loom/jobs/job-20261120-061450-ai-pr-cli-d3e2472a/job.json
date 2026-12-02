@@ -1,0 +1,14 @@
+{
+  "id": "job-20261120-061450-ai-pr-cli-d3e2472a",
+  "title": "AI 커밋·PR 초안 생성 CLI 개발",
+  "goal": "미션 요구사항에 맞는 Python CLI의 기반을 마련하고 Git 변경 수집, AI API 연동, 결과 검증 기능을 단계적으로 개발한다.",
+  "status": "RUNNING",
+  "created_at": "2026-11-20T06:14:50+00:00",
+  "updated_at": "2026-12-02T19:45:04+00:00",
+  "context_refs": [],
+  "task_ids": [
+    "task-20261120-061500-python-cli-a104f7f5"
+  ],
+  "branch_name": "develop",
+  "checkpoint_ids": []
+}
