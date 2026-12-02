@@ -1,4 +1,5 @@
-.loom
+# Loom belongs to each local workspace, on every branch.
+/.loom/
 
 # 로컬 설정과 비밀값
 .env
