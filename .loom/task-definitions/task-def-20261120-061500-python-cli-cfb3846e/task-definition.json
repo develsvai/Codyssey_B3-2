@@ -4,7 +4,7 @@
   "title": "Python CLI 기본 구조와 환경설정 구성",
   "description": "사용자 요청: 오케 기본 구조만 잡아봐. 앞서 제안한 모듈 분리 구조, CLI 진입점, 환경변수 로딩과 사용 안내를 구성한다.",
   "created_at": "2026-11-20T06:15:00+00:00",
-  "updated_at": "2026-12-02T19:45:04+00:00",
+  "updated_at": "2026-12-02T19:50:35+00:00",
   "order_index": 1,
   "legacy_task_id": "task-20261120-061500-python-cli-a104f7f5",
   "depends_on": [],

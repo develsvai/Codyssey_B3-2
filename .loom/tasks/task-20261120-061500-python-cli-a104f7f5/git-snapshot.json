@@ -12,5 +12,19 @@
     ],
     "captured_at": "2026-12-02T19:45:04+00:00"
   },
-  "after": null
+  "after": {
+    "available": true,
+    "branch_name": "develop",
+    "commit_sha": "0cfce4034fd4e06b0373e58ea12d3dcc29b2d0da",
+    "dirty": true,
+    "staged_files": [],
+    "modified_files": [
+      ".loom/job-runs/job-run-20261202-194504-job-20261120-061450-ai-pr-cli-d3e2472a-d4c2fdad/job-run.json",
+      ".loom/task-definitions/task-def-20261120-061500-python-cli-cfb3846e/task-definition.json"
+    ],
+    "untracked_files": [
+      "\"docs/\\355\\217\\211\\352\\260\\200_\\355\\225\\255\\353\\252\\251.md\""
+    ],
+    "captured_at": "2026-12-02T19:50:35+00:00"
+  }
 }

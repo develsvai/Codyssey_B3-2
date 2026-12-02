@@ -1,1 +1,2 @@
 [2026-12-02T19:45:04+00:00] agent=codex task=task-20261120-061500-python-cli-a104f7f5 Foreground task session started.
+[2026-12-02T19:50:35+00:00] agent=codex task=task-20261120-061500-python-cli-a104f7f5 CLI/Service/Core/Infrastructure 기본 구조 구성과 검증 완료. 구문 컴파일, 도움말 3종, 오류 경로 10건, 설정 우선순위·비밀값 표시 방지, 가짜 서비스 출력, Git 제외 검증 통과. 구현 커밋 0cfce40. 실제 Git·AI·규칙 기능은 명시적 미구현 상태로 범위 유지.
